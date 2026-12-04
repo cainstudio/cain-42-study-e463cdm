@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e463-cdm-coverage-dividend-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/",
+   "decision_id": "fd_d6df8e7c49df4bf6ae8cb797",
+   "ip_flagged": 0,
+   "merkle_root": "0ea8ff1ff0719e417694739ec2417ce2a7bf419a662511531f0471f3688ccd3b",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000785",
+   "seal_number": 785,
+   "sealed_at": "2026-11-28T15:19:39Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}
